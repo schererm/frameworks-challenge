@@ -17,7 +17,7 @@ code, pre, samp, kbd {
 kbd { font-weight: bold; }
 h1, h2, h3, h4, h5, h6, th { font-weight: normal; }
 
-/* Minor third */
+
 h1 {
   font-size: 2.488em;
   margin-top: auto;
@@ -37,23 +37,11 @@ p, ul, ol, dl, table, blockquote, pre, h1, h2, h3, h4, h5, h6 {
 }
 ul ul, ol ol, ul ol, ol ul { margin: 0; }
 
-hr {
-  margin: 0;
-  border: none;
-  padding: 1.5rem 0 0;
-}
 
-/* Accounting for borders */
 table {
   line-height: calc(1.5rem - 1px);
   margin-bottom: -1px;
 }
-pre {
-  margin-top: calc(1.5rem - 1px);
-  margin-bottom: -1px;
-}
-
-/* Colors */
 
 body {
   color: #222; 
@@ -66,72 +54,25 @@ a, header nav a:visited, a code { color: #00e; }
 a:visited, a:visited code { color: #60b; }
 mark { color: inherit; }
 
-code, pre, samp, thead, tfoot { background-color: rgba(0, 0, 0, 0.05); }
-mark { background-color: #fe0; }
 
 main aside, blockquote, ins { border: solid rgba(0, 0, 0, 0.05); }
 pre, code, samp { border: solid rgba(0, 0, 0, 0.1); }
 th, td { border: solid #dbdbdb; }
 
-/* Layout */
 
 body { margin: 1.5rem 1ch; }
 
 body > header { text-align: center; }
 
 main, body > footer {
-  display: block; /* Just in case */
+  display: block; 
   max-width: 78ch;
   margin: auto;
 }
 
-main figure, main aside {
-  float: right;
-  margin: 1.5rem 0 0 1ch;
-}
-
-main aside {
-  max-width: 26ch;
-  border-width: 0 0 0 0.5ch;
-  padding: 0 0 0 0.5ch;
-}
-
-/* Copy blocks */
-
-blockquote {
-  margin-right: 3ch;
-  margin-left: 1.5ch;
-  border-width: 0 0 0 0.5ch;
-  padding: 0 0 0 1ch;
-}
-
-pre {
-  border-width: 1px;
-  border-radius: 2px;
-  padding: 0 0.5ch;
-  overflow-x: auto;
-}
-pre code {
-  border: none;
-  padding: 0;
-  background-color: transparent;
-  white-space: inherit;
-}
 
 img { max-width: 100%; }
 
-/* Lists */
-
-ul, ol, dd { padding: 0 0 0 3ch; }
-dd { margin: 0; }
-
-ul > li { list-style-type: disc; }
-li ul > li { list-style-type: circle; }
-li li ul > li { list-style-type: square; }
-
-ol > li { list-style-type: decimal; }
-li ol > li { list-style-type: lower-roman; }
-li li ol > li { list-style-type: lower-alpha; }
 
 nav ul {
   padding: 0;
@@ -142,9 +83,6 @@ nav ul li {
   padding-left: 1ch;
   white-space: nowrap;
 }
-nav ul li:first-child { padding-left: 0; }
-
-/* Tables */
 
 table {
   width: 100%;
@@ -157,7 +95,6 @@ th, td {
   padding: 0 0.5ch;
 }
 
-/* Copy inline */
 
 a { text-decoration: none; }
 
@@ -181,4 +118,101 @@ code, samp {
   border-radius: 2px;
   padding: 0.1em 0.2em;
   white-space: nowrap;
+}
+
+.site-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1rem 0;
+  max-width: 78ch;
+  margin: 0 auto;
+}
+
+.logo {
+  font-family: Palatino, Georgia, serif;
+  font-size: 1.6rem;
+  letter-spacing: 0.02em;
+  text-transform: lowercase;
+  margin: 0;
+}
+
+.nav-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.nav-list li {
+  display: inline-block;
+  margin-left: 1rem;
+}
+
+.nav-list a {
+  color: var(--muted);
+  text-decoration: none;
+  padding: 0.25rem 0.4rem;
+  border-radius: 6px;
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+  align-items: center;
+  padding: 2rem 0;
+  max-width: 78ch;
+  margin: 0 auto;
+}
+
+.hero-inner h2 {
+  margin: 0 0 0.5rem 0;
+  font-size: 2rem;
+  color: #2a220f;
+}
+
+.hero-inner p {
+  margin: 0 0 1rem 0;
+  color: #333;
+}
+
+.lead { color: #444; margin-top: 0.25rem; margin-bottom: 1rem; }
+
+.llama-gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+}
+
+.llama-gallery figure {
+  background: var(--card-bg);
+  border-radius: 8px;
+  padding: 0.5rem;
+  margin: 0;
+  text-align: center;
+  box-shadow: 0 1px 0 rgba(0,0,0,0.04);
+}
+
+.llama-gallery img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 6px;
+  object-fit: cover;
+}
+
+.llama-gallery figcaption {
+  margin-top: 0.5rem;
+  font-size: 0.95rem;
+  color: var(--muted);
+}
+
+.site-footer {
+  max-width: 78ch;
+  margin: 2rem auto;
+  padding-top: 1rem;
+  text-align: center;
+  color: #333;
+  border-top: 1px solid rgba(0,0,0,0.04);
 }

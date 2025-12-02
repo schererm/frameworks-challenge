@@ -1,23 +1,63 @@
 <!DOCTYPE html>
 <html lang="en">
   <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Homepage</title>
-    <link rel="stylesheet" href="screen.css">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<link rel="stylesheet" href="//writ.cmcenroe.me/1.0.4/writ.min.css">
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Llama Mama — Home</title>
+    <!-- Make sure this matches your CSS filename (screen.css or styles.css) -->
+    <link rel="stylesheet" href="screen.css" />
   </head>
   <body>
+    <header class="site-header">
+      <h1 class="logo">Llama Mama</h1>
+      <nav aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </nav>
+    </header>
+
     <main>
-    <h1>llama mama</h1>
-    <nav>
-      <ul>
-        <li><a href="index.html" class="active">Home</a></li>
-        <li><a href="about.html">About</a></li>
-      </ul>
-    </nav>
-    <script src="index.js"></script>
+      <section class="hero">
+        <div class="hero-inner">
+          <h2>Welcome to Llama Mama</h2>
+          <p>Home of friendly llamas, come see us!</p>
+        </div>
+        <div class="hero-photo" aria-hidden="true">
+          <!-- decorative placeholder if you want a big image -->
+        </div>
+      </section>
+
+      <section class="gallery-section" aria-labelledby="gallery-title">
+        <h3 id="gallery-title">Our Llamas</h3>
+
+        <div class="llama-gallery">
+          <figure>
+            <img src="llama-1.jpeg" alt="Llama standing in a field" loading="lazy" />
+            <figcaption>Mama Llama looking proud</figcaption>
+          </figure>
+
+          <figure>
+            <img src="llama-2.jpeg" alt="Two llamas together" loading="lazy" />
+            <figcaption>Siblings enjoying a snack</figcaption>
+          </figure>
+
+          <figure>
+            <img src="llama-3.jpeg" alt="Llama close-up portrait" loading="lazy" />
+            <figcaption>Hanging out in the field</figcaption>
+          </figure>
+        </div>
+      </section>
     </main>
+
+    <footer class="site-footer">
+      <p>© <span id="year"></span> Llama Mama</p>
+    </footer>
+
+    <script>
+      // small script to keep footer year current
+      document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
   </body>
 </html>
